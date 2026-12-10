@@ -115,6 +115,7 @@
     #main-navigation ul {
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
       margin: 0;
       padding: 12px 0;
@@ -278,6 +279,14 @@
       font-size: 0.76rem;
       font-weight: 800;
     }
+    /* 기말 프로젝트 강조 배지 */
+    .project-label.final-badge {
+      background: rgba(199, 126, 92, 0.14);
+      color: #9f5737;
+    }
+    .project-card.final-card {
+      border-color: rgba(199, 126, 92, 0.35);
+    }
     .project-card p {
       margin: 10px 0 22px;
       color: var(--muted);
@@ -342,7 +351,7 @@
         justify-content: space-between;
         padding: 9px 0;
       }
-      #main-navigation a { padding: 8px 9px; font-size: 0.82rem; }
+      #main-navigation a { padding: 7px 8px; font-size: 0.8rem; }
       #main-content { padding-top: 8px; }
       section { padding-top: 38px; }
       .section-heading { margin-bottom: 18px; }
@@ -383,6 +392,7 @@
         <li><a href="#interests">관심사</a></li>
         <li><a href="#activities">주요 활동</a></li>
         <li><a href="#projects">프로젝트</a></li>
+        <li><a href="#final-project">기말 프로젝트</a></li>
       </ul>
     </div>
   </nav>
@@ -465,7 +475,7 @@
         </div>
         <p class="section-intro">직접 만든 작업과 결과물을 모아 두는 공간입니다.</p>
         <div class="project-grid">
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>오늘의 할 일 관리 앱</h3>
             <p>하루의 할 일을 정리하고 확인할 수 있도록 만든 체크리스트 프로젝트.</p>
@@ -473,7 +483,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>디지털 이름 도장 생성기</h3>
             <p>행정 서류 및 공문서 작성을 자주 처리하는 교사를 위한 도장 만들기.</p>
@@ -481,7 +491,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-           <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>감정 상태 별 명언 추천 앱</h3>
             <p>감정 상태에 따라 다른 명언을 추천해 주는 프로젝트.</p>
@@ -489,7 +499,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-           <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>동물 카드 짝 맞추기</h3>
             <p>동물 카드의 짝을 맞추는 초등학교 저학년 전용 게임.</p>
@@ -497,7 +507,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-           <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>KDC 카드 짝 맞추기</h3>
             <p>KDC 카드의 짝을 맞추는 초등학교 고학년과 중학생 전용 게임.</p>
@@ -505,7 +515,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-                     <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>독도 퀴즈</h3>
             <p>자랑스러운 우리나라의 영토인 독도에 대한 퀴즈.</p>
@@ -513,7 +523,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-                     <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>도형 퀴즈</h3>
             <p>도형의 모양을 맞추는 수학 퀴즈.</p>
@@ -521,7 +531,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-                   <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>조선 연표</h3>
             <p>여러 사건들과 그에 대한 설명을 포함한 조선 연표.</p>
@@ -529,7 +539,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-                     <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>역량 성장 레이더</h3>
             <p>학생의 역량 성장을 파악하는 사이트.</p>
@@ -537,7 +547,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>3D 주사위 시뮬레이터</h3>
             <p>3D 회전 애니메이션 구현 및 확률 통계 표를 출력하는 앱.</p>
@@ -545,7 +555,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>속담 이어 말하기 게임</h3>
             <p>속담의 앞 구절이 제시되면 뒤 구절을 맞추는 게임.</p>
@@ -553,15 +563,15 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
-            <h3>수학 연산 학습 앱 </h3>
+            <h3>수학 연산 학습 앱</h3>
             <p>사칙연산 게임.</p>
             <a class="project-link" href="math.html" target="_blank">
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-                    <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>초등학교 저학년 시계 읽기 연습 앱</h3>
             <p>아날로그 시계 읽기 연습 앱.</p>
@@ -569,7 +579,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>캐치마인드</h3>
             <p>그림을 그리면 AI가 정답을 맞추는 대화형 그림 퀴즈.</p>
@@ -577,7 +587,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>칼로리 계산 앱</h3>
             <p>음식 사진을 올리면 칼로리를 추정해 알려주고 기록해 주는 앱.</p>
@@ -585,7 +595,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>오늘의 운동</h3>
             <p>운동 기록 저장 및 조회 기능이 추가된 앱.</p>
@@ -593,7 +603,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-                    <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>영수증 지출 관리</h3>
             <p>영수증 이미지를 올리면 정보를 추출해 정리하고 엑셀 파일로 내려받을 수 있게 하는 앱.</p>
@@ -601,7 +611,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>우리반 생일 달력</h3>
             <p>우리 반 아이들의 다가오는 생일, 월별 필터 및 D-Day를 정렬하는 학급 생일 관리 앱.</p>
@@ -609,7 +619,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>고민 우체통</h3>
             <p>웹 앱에서 입력한 고민 내용이 구글 시트에 자동 저장되고 교사 이메일로 알림이 발송되는 앱.</p>
@@ -617,7 +627,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-                    <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>가상 전시</h3>
             <p>방향 키로 캐릭터를 조종해 작품을 감상하고, 이미지 파일 업로드 및 댓글 감상평이 DB에 저장되는 복합 2D 앱.</p>
@@ -625,7 +635,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>반티 사이즈</h3>
             <p>번호와 사이즈를 드롭다운으로 선택해 실시간 현황을 집계하고 엑셀로 다운로드하는 설문 앱.</p>
@@ -633,7 +643,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>활동 성향</h3>
             <p>초등학생의 탐구, 표현, 협력, 계획 성향을 측정하고 시각화 리포트 및 교사의 상담·지도 활동을 지원하는 데이터 연동형 웹 앱.</p>
@@ -641,7 +651,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>학급 게시판</h3>
             <p>교사와 학생이 중요한 학급 공지사항과 알림장, 학급 일정을 한눈에 공유하고 실시간으로 소통하는 학급 전용 웹 앱.</p>
@@ -649,7 +659,7 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-          <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>학급 칭찬 보상 게임</h3>
             <p>학생들의 칭찬 포인트를 실시간으로 관리하고 상점 아이템을 구매·사용할 수 있는 학급 경영 웹 앱.</p>
@@ -657,12 +667,31 @@
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
-                    <article class="project-card" id="project-todo">
+          <article class="project-card">
             <span class="project-label">PERSONAL PROJECT</span>
             <h3>수준별 독해 도우미</h3>
-            <p>읽기 자료(텍스트)를 입력받아 수준별(학년별)로 변환해 주는 학생 맞춤형 독해 지원 웹 .</p>
+            <p>읽기 자료(텍스트)를 입력받아 수준별(학년별)로 변환해 주는 학생 맞춤형 독해 지원 웹 앱.</p>
             <a class="project-link" href="https://script.google.com/macros/s/AKfycbyoIcZoA324ysd46uzrYpIlBc_AGOZFYRIURy1yNbqz_7SdJjgg3xSdW6bBlVD6SzZ6/exec" target="_blank">
               프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 03-5: 기말 프로젝트 -->
+      <section id="final-project" aria-labelledby="final-project-title">
+        <div class="section-heading">
+          <span class="section-number">05 /</span>
+          <h2 id="final-project-title">기말 프로젝트</h2>
+        </div>
+        <p class="section-intro">배운 내용을 종합해 기획하고 완성한 기말 프로젝트 결과물입니다.</p>
+        <div class="project-grid">
+          <article class="project-card final-card">
+            <span class="project-label final-badge">FINAL PROJECT</span>
+            <h3>기말 프로젝트 제목을 입력하세요</h3>
+            <p>프로젝트의 기획 의도, 주요 기능, 그리고 구현 과정을 간단히 소개해 주세요.</p>
+            <a class="project-link" href="final-project.html" target="_blank">
+              기말 프로젝트 결과물 보기 <span aria-hidden="true">↗</span>
             </a>
           </article>
         </div>
