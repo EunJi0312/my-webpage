@@ -324,6 +324,9 @@
     .copyright { margin: 0; color: var(--muted); font-size: 0.82rem; }
 
     /* Responsive layouts */
+    @media (min-width: 641px) and (max-width: 900px) {
+      .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     @media (max-width: 640px) {
       .container { width: min(100% - 32px, var(--content-width)); }
       #site-header { padding: 58px 0 52px; }
@@ -445,13 +448,6 @@
             </li>
             <li class="activity-item">
               <span class="activity-mark" aria-hidden="true">02</span>
-              <div>
-                <h3>오봉집 청주지웰점</h3>
-                <p>아르바이트 경험을 통해 다양한 사람들과 함께 일하고 있습니다.</p>
-              </div>
-            </li>
-            <li class="activity-item">
-              <span class="activity-mark" aria-hidden="true">03</span>
               <div>
                 <h3>두끼 청주지웰시티점</h3>
                 <p>현장에서 소통하며 서비스 경험을 쌓았습니다.</p>
